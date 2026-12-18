@@ -1,0 +1,64 @@
+title: "[Q&A]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use esta categoria para tirar dúvidas sobre uso, configuração e solução de problemas. Antes de publicar, pesquise nas discussões e issues existentes.
+
+  - type: dropdown
+    id: topico
+    attributes:
+      label: Tipo de dúvida
+      description: Selecione o tema mais próximo da sua pergunta.
+      options:
+        - Instalação e configuração
+        - Uso e recursos
+        - Erro ou comportamento inesperado
+        - Dados ou formato de arquivo
+        - Outro
+    validations:
+      required: true
+
+  - type: textarea
+    id: pergunta
+    attributes:
+      label: Qual é a sua dúvida?
+      description: Descreva o que você está tentando fazer e o resultado esperado.
+    validations:
+      required: true
+
+  - type: input
+    id: ambiente
+    attributes:
+      label: Versão e ambiente
+      placeholder: "Ex.: Python 3.12 | Ubuntu 24.04 | commit ou versão"
+    validations:
+      required: true
+
+  - type: textarea
+    id: tentativas
+    attributes:
+      label: O que você já tentou?
+      description: Informe passos executados, configurações usadas ou alternativas testadas.
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Código, comando ou log relevante (opcional)
+      description: Cole apenas o trecho necessário para reproduzir ou entender o problema (remova tokens e senhas).
+      render: shell
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: verificacao
+    attributes:
+      label: Checklist antes de enviar
+      options:
+        - label: Pesquisei nas discussões e issues existentes e não encontrei resposta.
+          required: true
+        - label: Removi dados sensíveis (chaves, tokens, senhas) dos exemplos e logs.
+          required: true

@@ -1,12 +1,42 @@
-# Pendulo com movimento harmônico amortecido 
-O respositório contém diversos gráficos úteis para a análise do movimento:
- - Gráfico Energia Cinética x Tempo;
- - Gráfico X x Tempo;
- - Gráfico Y x Tempo;
- - Gráfico de comparação da variação no eixo X e Y;
- - Gráfico de tendência em relação ao eixo X
+# Pêndulo com movimento harmônico amortecido
 
+Este repositório reúne dados, scripts de análise e gráficos de um experimento de
+movimento harmônico amortecido (MHA).
 
-Além de outros materiais decorrentes dos dois programas de python e dos Softwares SciDavis e Tracker.
+## Estrutura
 
-Obs.: O arquivo em formato .trk deverá ser aberto usando o software Tracker.
+- `src/`: scripts Python para análise dos dados.
+- `data/raw/`: dados originais e arquivo do Tracker.
+- `data/processed/`: dados selecionados já processados.
+- `assets/figures/`: gráficos existentes do experimento.
+- `outputs/`: gráficos e planilhas gerados pelos scripts (não versionados).
+
+## Executar as análises
+
+Requisitos: Python 3 e as bibliotecas `matplotlib`, `numpy`, `pandas` e `scipy`.
+Instale as dependências na raiz do repositório com:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Na raiz do repositório, execute a análise completa:
+
+```bash
+python src/analise_mha_modulada.py
+```
+
+Para executar somente o ajuste da tabela:
+
+```bash
+python src/analise_mha.py
+```
+
+Os scripts usam `data/raw/dados_mha.csv` por padrão. Os resultados são gravados
+em `outputs/data/` e `outputs/figures/`.
+
+## Materiais do experimento
+
+Os gráficos incluem energia cinética em função do tempo, posições X e Y,
+comparação entre os eixos e tendência no eixo X. O arquivo
+`data/raw/video_mha.trk` deve ser aberto no software Tracker.

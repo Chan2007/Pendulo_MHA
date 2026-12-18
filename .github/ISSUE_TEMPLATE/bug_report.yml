@@ -1,0 +1,46 @@
+name: Relatar um problema
+description: Reporte um erro nas análises ou nos resultados.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Descreva um problema reproduzível. Não anexe dados sensíveis ou arquivos que não possam ser compartilhados publicamente.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: O que aconteceu?
+      description: Informe o resultado observado e o que esperava que acontecesse.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Como reproduzir
+      description: Liste os comandos e passos necessários para reproduzir o problema.
+      placeholder: |
+        1. Execute ...
+        2. Observe ...
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Ambiente
+      description: Informe as versões do Python e do sistema operacional.
+      placeholder: "Python 3.12 | Ubuntu 24.04"
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Erro ou saída relevante
+      description: Inclua o traceback ou um trecho pequeno da saída, removendo dados pessoais.
+      render: text
+    validations:
+      required: false

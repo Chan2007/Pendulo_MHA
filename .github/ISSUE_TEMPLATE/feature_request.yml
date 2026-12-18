@@ -1,0 +1,28 @@
+name: Sugerir uma melhoria
+description: Proponha uma melhoria para as análises ou a documentação.
+title: "[Ideia]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Qual necessidade a melhoria atende?
+      description: Descreva o problema ou a limitação que motivou a sugestão.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Descreva a melhoria
+      description: Explique como gostaria que o projeto se comportasse.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+      description: Opcionalmente, descreva outras soluções que avaliou.
+    validations:
+      required: false
